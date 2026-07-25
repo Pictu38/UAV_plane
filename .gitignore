@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.tmp/
+
+app/outputs/
+test_treak/
+данные для разработки/
+
+*.tif
+*.tiff
+
+.conda/
+.venv/
+venv/
